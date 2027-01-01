@@ -19,7 +19,7 @@
 
     behaviors: [
         {
-      "name": "HorizontalAttachable"
+      "name": "UnstableFalling", properties: {attachableFaces: ["down"], exceptions: ["storageshelves:urnstorageshelf-*"], fallSound: "game:sounds/effect/toolbreak"}
     }],
 
 
@@ -64,4 +64,6 @@ creativeinventory: { "general": ["*-east"], "decorative": ["*-east"] },
 		"break": "block/planks",
 		"walk": "walk/wood"
 	}
+}
+
 }
