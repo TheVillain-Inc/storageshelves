@@ -1,0 +1,66 @@
+
+{
+	"code": "storageshelftrunk",
+	"creativeinventory": {
+		"general": [ "*" ],
+		"examplemod": [ "*" ]
+	},
+	"blockmaterial": "Wood",
+	
+	
+	 faceCullMode: "NeverCull",
+    sidesolid: {
+        all: false
+    },
+    sideopaque: {
+        all: false
+    },
+
+
+    behaviors: [
+        {
+      "name": "HorizontalAttachable"
+    }],
+
+attributes: {
+        handbook: {
+            groupBy: ["crudestorageshelf-*"],
+            extraSections: [
+                { title: "storageshelf-handbook-help-title", text: "storageshelftrunk-handbook-help-text" }
+            ]
+        }
+        },
+
+variantgroups: [
+        {
+      "code": "side",
+      "loadFromProperties": "abstract/horizontalorientation"
+    }
+      ],
+shapeByType: {
+		"*-north": { base: "block/storageshelftrunk", rotateY: 0 },
+		"*-east": { base: "block/storageshelftrunk", rotateY: 270 },
+		"*-west": { base: "block/storageshelftrunk", rotateY: 90 },
+		"*-south": { base: "block/storageshelftrunk", rotateY: 180 },
+	},
+creativeinventory: { "general": ["*-east"], "decorative": ["*-east"] },
+
+
+
+	
+
+
+	combustibleProps: {
+		burnTemperature: 600,
+		burnDuration: 35,
+
+
+
+	"resistance": 3,
+	"sounds": {
+		"place": "block/planks",
+		"hit": "block/planks",
+		"break": "block/planks",
+		"walk": "walk/wood"
+	}
+}

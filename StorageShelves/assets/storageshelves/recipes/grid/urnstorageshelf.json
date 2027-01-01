@@ -1,0 +1,17 @@
+{
+	"ingredientPattern": "NPN,WSW,N_N",
+	"ingredients": {
+		"P": { "type": "item", "code": "game:plank-*", "name": "wood", "allowedVariants": ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "purpleheart"], "quantity": 2 },
+		"W": { "type": "item", "code": "game:plank-*", "name": "wood", "allowedVariants": ["birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "purpleheart"], "quantity": 4 },
+		"S": { "type": "item", "tags": ["tool-saw"], "isTool": true  },
+		"N": { "type": "item", "code": "game:metalnailsandstrips-{metal}" }
+	},
+	"allowedVariants": {
+		"metal": ["blackbronze", "tinbronze", "bismuthbronze", "iron", "meteoriciron", "steel" ]
+	},
+
+	"width": 3,
+	"height2": 3,
+	"recipeGroup": 1,
+	"output": { "type": "block", "code": "storageshelves:urnstorageshelf-east", "quantity": 1}
+}

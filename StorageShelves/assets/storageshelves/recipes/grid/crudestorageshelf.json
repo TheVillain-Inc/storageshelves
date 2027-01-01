@@ -1,0 +1,12 @@
+{
+	"ingredientPattern": "RKR,GGG",
+	"ingredients": {
+		"R": { "type": "item", "code": "game:rope" },
+		"K": { "type": "item", "tags": ["tool-knife"], "isTool": true },
+		"G": { "type": "item", "code": "game:stick" }
+	},
+	"width": 3,
+	"height": 2,
+	"output": { "type": "block", "code": "storageshelves:crudestorageshelf-east", "quantity": 1 }
+
+}

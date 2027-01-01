@@ -1,0 +1,10 @@
+{
+  "type": "content",
+  "modid": "storageshelves",
+  "name": "Storage Shelves",
+  "authors": [
+    "TheVillain"
+  ],
+  "description": "Chests dont just stick to walls, they sit on shelves",
+  "version": "1.0.0"
+}

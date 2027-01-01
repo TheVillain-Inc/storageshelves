@@ -1,0 +1,202 @@
+{
+	"editor": {
+		"collapsedPaths": ",Root/origin/floor",
+		"allAngles": false,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+		"brass": [16,16]
+	},
+	"textures": {
+		"iron": "game:block/metal/ingot/iron",
+		"iron5": "game:block/metal/sheet/iron5",
+		"aged1": "game:block/wood/planks/aged/aged1"
+	},
+	"elements": [
+		{
+			"name": "origin",
+			"from": [ 8.0, 2.3, 8.0 ],
+			"to": [ 8.0, 2.3, 8.0 ],
+			"rotationOrigin": [ 8.0, 2.3, 8.0 ],
+			"faces": {
+				"north": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"east": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"south": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"west": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"up": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"down": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false }
+			},
+			"children": [
+				{
+					"name": "surfaceW",
+					"from": [ -8.0, -1.0, -8.0 ],
+					"to": [ 8.0, 0.0, 7.0 ],
+					"faces": {
+						"north": { "texture": "#aged1", "uv": [ 0.0, 7.5, 16.0, 8.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+						"east": { "texture": "#aged1", "uv": [ 0.0, 3.5, 15.0, 4.5 ], "windMode": [-1,-1,-1,-1] },
+						"south": { "texture": "#aged1", "uv": [ 0.0, 12.0, 16.0, 13.0 ] },
+						"west": { "texture": "#aged1", "uv": [ 0.5, 14.5, 15.5, 15.5 ] },
+						"up": { "texture": "#aged1", "uv": [ 0.0, 0.5, 16.0, 15.5 ] },
+						"down": { "texture": "#aged1", "uv": [ 0.0, 0.5, 16.0, 15.5 ] }
+					},
+					"children": [
+						{
+							"name": "supportE",
+							"from": [ 14.0, -1.0, 0.0 ],
+							"to": [ 16.0, 0.0, 11.0 ],
+							"rotationOrigin": [ 15.0, 2.0, 0.0 ],
+							"faces": {
+								"north": { "texture": "#iron5", "uv": [ 5.5, 11.0, 7.5, 12.0 ] },
+								"east": { "texture": "#iron5", "uv": [ 4.5, 5.0, 15.5, 6.0 ] },
+								"south": { "texture": "#iron5", "uv": [ 6.0, 5.0, 8.0, 6.0 ] },
+								"west": { "texture": "#iron5", "uv": [ 4.5, 6.5, 15.5, 7.5 ] },
+								"up": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 11.0 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+								"down": { "texture": "#iron5", "uv": [ 3.0, 1.5, 14.0, 3.5 ], "rotation": 90 }
+							},
+							"children": [
+								{
+									"name": "rivet59",
+									"from": [ 0.6, 1.5, 3.8 ],
+									"to": [ 1.6, 2.5, 6.2 ],
+									"rotationOrigin": [ 1.0, 1.9, 4.0 ],
+									"rotationX": 90.0,
+									"rotationZ": -45.0,
+									"faces": {
+										"north": { "texture": "#iron", "uv": [ 8.5, 6.5, 9.5, 7.5 ] },
+										"east": { "texture": "#iron", "uv": [ 5.0, 7.0, 7.5, 8.0 ] },
+										"south": { "texture": "#iron", "uv": [ 11.5, 8.5, 12.5, 9.5 ] },
+										"west": { "texture": "#iron", "uv": [ 0.0, 3.0, 2.5, 4.0 ] },
+										"up": { "texture": "#iron", "uv": [ 13.0, 5.0, 14.0, 7.5 ] },
+										"down": { "texture": "#iron", "uv": [ 5.5, 8.0, 6.5, 10.5 ] }
+									}
+								},
+								{
+									"name": "rivet60",
+									"from": [ 0.6, 1.5, 9.8 ],
+									"to": [ 1.6, 2.5, 12.2 ],
+									"rotationOrigin": [ 1.0, 1.9, 10.0 ],
+									"rotationX": 90.0,
+									"rotationZ": -45.0,
+									"faces": {
+										"north": { "texture": "#iron", "uv": [ 9.0, 5.5, 10.0, 6.5 ] },
+										"east": { "texture": "#iron", "uv": [ 5.0, 7.0, 7.5, 8.0 ] },
+										"south": { "texture": "#iron", "uv": [ 12.0, 8.5, 13.0, 9.5 ] },
+										"west": { "texture": "#iron", "uv": [ 0.0, 3.0, 2.5, 4.0 ] },
+										"up": { "texture": "#iron", "uv": [ 13.0, 5.0, 14.0, 7.5 ] },
+										"down": { "texture": "#iron", "uv": [ 5.5, 8.0, 6.5, 10.5 ] }
+									}
+								}
+							]
+						},
+						{
+							"name": "supportW",
+							"from": [ 0.0, -1.0, 0.0 ],
+							"to": [ 2.0, 0.0, 11.0 ],
+							"rotationOrigin": [ 1.0, 2.0, 0.0 ],
+							"faces": {
+								"north": { "texture": "#iron", "uv": [ 8.5, 10.5, 10.5, 11.5 ] },
+								"east": { "texture": "#iron", "uv": [ 4.5, 5.0, 15.5, 6.0 ] },
+								"south": { "texture": "#iron", "uv": [ 9.0, 10.0, 11.0, 11.0 ] },
+								"west": { "texture": "#iron", "uv": [ 4.0, 6.5, 15.0, 7.5 ] },
+								"up": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 11.0 ], "enabled": false },
+								"down": { "texture": "#iron", "uv": [ 3.0, 1.5, 14.0, 3.5 ], "rotation": 90 }
+							},
+							"children": [
+								{
+									"name": "rivet61",
+									"from": [ 0.6, 1.5, 3.8 ],
+									"to": [ 1.6, 2.5, 6.2 ],
+									"rotationOrigin": [ 1.0, 1.9, 4.0 ],
+									"rotationX": 90.0,
+									"rotationZ": -45.0,
+									"faces": {
+										"north": { "texture": "#iron", "uv": [ 8.5, 4.5, 9.5, 5.5 ] },
+										"east": { "texture": "#iron", "uv": [ 5.0, 7.0, 7.5, 8.0 ] },
+										"south": { "texture": "#iron", "uv": [ 12.0, 8.0, 13.0, 9.0 ] },
+										"west": { "texture": "#iron", "uv": [ 0.0, 3.0, 2.5, 4.0 ] },
+										"up": { "texture": "#iron", "uv": [ 13.0, 5.0, 14.0, 7.5 ] },
+										"down": { "texture": "#iron", "uv": [ 5.5, 8.0, 6.5, 10.5 ] }
+									}
+								},
+								{
+									"name": "rivet62",
+									"from": [ 0.6, 1.5, 9.8 ],
+									"to": [ 1.6, 2.5, 12.2 ],
+									"rotationOrigin": [ 1.0, 1.9, 10.0 ],
+									"rotationX": 90.0,
+									"rotationZ": -45.0,
+									"faces": {
+										"north": { "texture": "#iron", "uv": [ 9.5, 5.5, 10.5, 6.5 ] },
+										"east": { "texture": "#iron", "uv": [ 5.0, 7.0, 7.5, 8.0 ] },
+										"south": { "texture": "#iron", "uv": [ 12.0, 8.0, 13.0, 9.0 ] },
+										"west": { "texture": "#iron", "uv": [ 0.0, 3.0, 2.5, 4.0 ] },
+										"up": { "texture": "#iron", "uv": [ 13.0, 5.0, 14.0, 7.5 ] },
+										"down": { "texture": "#iron", "uv": [ 5.5, 8.0, 6.5, 10.5 ] }
+									}
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	],
+	"animations": [
+		{
+			"name": "opened",
+			"code": "opened",
+			"quantityframes": 30,
+			"onActivityStopped": "EaseOut",
+			"onAnimationEnd": "Hold",
+			"keyframes": [
+				{
+					"frame": 0,
+					"elements": {
+						"origin": { "rotationX": 0.0, "rotationY": 90.0, "rotationZ": 0.0 }
+					}
+				}
+			]
+		},
+
+		{
+			"name": "opened",
+			"code": "opened",
+			"quantityframes": 2,
+			"onActivityStopped": "Rewind",
+			"onAnimationEnd": "Hold",
+			"keyframes": [
+				{
+					"frame": 0,
+					"elements": {
+						"origin": { "rotationX": 0.0, "rotationY": 88.0, "rotationZ": 0.0 }
+					}
+				}
+			]
+		},
+
+		{
+			"name": "lidopen",
+			"code": "lidopen",
+			"quantityframes": 30,
+			"onActivityStopped": "Rewind",
+			"onAnimationEnd": "Hold",
+			"keyframes": [
+				{
+					"frame": 0,
+					"elements": {
+
+					}
+				},
+				{
+					"frame": 29,
+					"elements": {
+
+					}
+				}
+			]
+		},
+
+	]
+}

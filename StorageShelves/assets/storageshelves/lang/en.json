@@ -1,0 +1,16 @@
+{
+	"block-crudestorageshelf-*": "Crude Basket Shelf",
+	"block-storageshelf-*": "Chest Storage Shelf",
+	"block-urnstorageshelf-*": "Storage Vessel Rack",
+	"block-storageshelftrunk-*": "Trunk Storage Shelf",
+
+
+	/// Handbook Descriptions
+
+    "game:storageshelf-handbook-help-title": "What it can hold:",
+    "game:crudestorageshelf-handbook-help-text": "A crude shelf that can only support a woven basket against a wall",
+	"game:urnstorageshelf-handbook-help-text": "A rack that can support a ceramic storage vessel against a wall",
+	"game:storageshelf-handbook-help-text": "A shelf that can support single block chests against a wall",
+	"game:storageshelftrunk-handbook-help-text": "A double shelf that can support a trunk against a wall"
+
+}

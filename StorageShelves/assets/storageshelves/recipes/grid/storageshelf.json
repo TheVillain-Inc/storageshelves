@@ -1,0 +1,13 @@
+{
+	"ingredientPattern": "NWN,NWN,_W_",
+	"ingredients": {
+		"W": { "type": "item", "code": "game:plank-*" },
+		"N": { "type": "item", "code": "game:metalnailsandstrips-{metal}" }
+	},
+	"allowedVariants": {
+		"metal": ["blackbronze", "tinbronze", "bismuthbronze", "iron", "meteoriciron", "steel" ]
+	},
+	"width": 3,
+	"height": 3,
+	"output": { "type": "block", "code": "storageshelves:storageshelf-east", "quantity": 1}
+}
